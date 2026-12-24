@@ -94,7 +94,7 @@ The preview profile outputs an installable `.apk`; production outputs a Google P
 - Demo video: **Add URL**
 - Preview APK: **Add EAS artifact URL**
 - Play Store listing: **Add URL when published**
-- Source repository: **Add URL**
+- Source repository: https://github.com/KARUUUUUU/currency-exchange-wallet
 
 ## Cash in, transfers, and saved banks
 
